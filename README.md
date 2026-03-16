@@ -1,2 +1,2 @@
-# Q_2025_10_18_gdp_hello_godot_script
+# Hello Godot 
 Godot Package with sample of code in godot script
