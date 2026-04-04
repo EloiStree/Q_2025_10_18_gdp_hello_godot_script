@@ -1,9 +1,9 @@
-[gd_scene load_steps=2 format=3 uid="uid://co737odr2d6is"]
+[gd_scene format=3 uid="uid://co737odr2d6is"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_qrc48"]
 
-[node name="MainDemo" type="Node3D"]
+[node name="MainDemo" type="Node3D" unique_id=1722515400]
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1163306330]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 mesh = SubResource("CapsuleMesh_qrc48")
